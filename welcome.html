@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Quản lý Bánh Ngọt</title>
+  <link rel="stylesheet" href="welcome.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cakes – API quản lý bánh ngọt (CRUD)</h1>
+
+    <div class="api-list">
+      <div class="api-item post">
+        <span class="method">POST</span>
+        <span class="path">/api/cakes</span>
+        <span class="desc">Tạo bánh mới (yêu cầu đăng nhập)</span>
+      </div>
+
+      <div class="api-item get">
+        <span class="method">GET</span>
+        <span class="path">/api/cakes</span>
+        <span class="desc">Lấy danh sách tất cả bánh</span>
+      </div>
+
+      <div class="api-item get">
+        <span class="method">GET</span>
+        <span class="path">/api/cakes/my</span>
+        <span class="desc">Lấy danh sách bánh của user hiện tại (yêu cầu đăng nhập)</span>
+      </div>
+
+      <div class="api-item get">
+        <span class="method">GET</span>
+        <span class="path">/api/cakes/{id}</span>
+        <span class="desc">Lấy chi tiết 1 bánh</span>
+      </div>
+
+      <div class="api-item put">
+        <span class="method">PUT</span>
+        <span class="path">/api/cakes/{id}</span>
+        <span class="desc">Cập nhật bánh (yêu cầu đăng nhập và là người tạo)</span>
+      </div>
+
+      <div class="api-item delete">
+        <span class="method">DELETE</span>
+        <span class="path">/api/cakes/{id}</span>
+        <span class="desc">Xóa bánh (yêu cầu đăng nhập và là người tạo)</span>
+      </div>
+
+      <div class="api-item get">
+        <span class="method">GET</span>
+        <span class="path">/api/cakes/categories/list</span>
+        <span class="desc">Lấy danh sách tất cả loại bánh</span>
+      </div>
+
+      <div class="api-item get">
+        <span class="method">GET</span>
+        <span class="path">/api/cakes/search</span>
+        <span class="desc">Tìm kiếm bánh theo tên, loại hoặc mô tả</span>
+      </div>
+    </div>
+  </div>
+ <script src="welcome.js"></script>
+</body>
+</html>

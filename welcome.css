@@ -1,0 +1,449 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+  }
+  
+  .api-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .api-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #333;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+  }
+  
+  .api-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+  }
+  
+  .method {
+    width: 80px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 6px;
+    color: white;
+    padding: 5px 0;
+  }
+  
+  .path {
+    font-weight: bold;
+    color: #333;
+    flex: 1;
+  }
+  
+  .desc {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* Màu cho từng loại HTTP method */
+  .post .method {
+    background-color: #4caf50;
+  }
+  
+  .get .method {
+    background-color: #3498db;
+  }
+  
+  .put .method {
+    background-color: #f39c12;
+  }
+  
+  .delete .method {
+    background-color: #e74c3c;
+  }
+  .create-form {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .create-form h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .create-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  
+  .create-form input,
+  .create-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+  }
+  
+  .create-form button {
+    margin-top: 15px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .create-form button:hover {
+    background-color: #3e8e41;
+  }
+  
+  #createMessage {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  .cake-list {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .cake-list h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .cake-item {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cake-item h4 {
+    margin: 0;
+    color: #2c3e50;
+  }
+  
+  .cake-item p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+  }
+  .my-cake-list {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .my-cake-list h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .my-cake-list .cake-item {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .my-cake-list .cake-item h4 {
+    margin: 0;
+    color: #2c3e50;
+  }
+  
+  .my-cake-list .cake-item p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+  }
+  .cake-detail {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .cake-detail h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .cake-detail form {
+    margin-bottom: 10px;
+  }
+  
+  .cake-detail label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .cake-detail input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+  }
+  
+  .cake-detail button {
+    margin-top: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .cake-detail button:hover {
+    background-color: #2e86c1;
+  }
+  
+  .cake-info-box {
+    background: #fff;
+    padding: 12px 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cake-info-box h4 {
+    margin-top: 0;
+    color: #2c3e50;
+  }
+  
+  .cake-info-box p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 14px;
+  }
+  .update-cake {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .update-cake h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .update-cake label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  
+  .update-cake input,
+  .update-cake textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+  }
+  
+  .update-cake button {
+    margin-top: 15px;
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .update-cake button:hover {
+    background-color: #e67e22;
+  }
+  
+  #updateCakeMessage {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  .delete-cake {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .delete-cake h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .delete-cake label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .delete-cake input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+  }
+  
+  .delete-cake button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .delete-cake button:hover {
+    background-color: #c0392b;
+  }
+  
+  #deleteCakeMessage {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  .category-list {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .category-list h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .category-list ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+  }
+  
+  .category-list li {
+    background: #fff;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    font-size: 15px;
+    color: #333;
+  }
+  
+  .category-list li strong {
+    color: #3498db;
+    margin-right: 8px;
+  }
+  .search-cake {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .search-cake h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .search-cake label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .search-cake input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+  }
+  
+  .search-cake button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .search-cake button:hover {
+    background-color: #2980b9;
+  }
+  
+  #searchCakeMessage {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  
+  #searchResultContainer .cake-item {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  #searchResultContainer .cake-item h4 {
+    margin: 0;
+    color: #2c3e50;
+  }
+  
+  #searchResultContainer .cake-item p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+  }
+                
