@@ -61,5 +61,42 @@
     </div>
   </div>
  <script src="welcome.js"></script>
+ <!-- Form tạo bánh mới -->
+<div class="create-form">
+  <h3>🍰 Tạo bánh mới</h3>
+  <form id="createCakeForm">
+    <div class="form-group">
+      <label for="cakeName">Tên bánh:</label>
+      <input type="text" id="cakeName" required placeholder="Nhập tên bánh..." />
+    </div>
+
+    <div class="form-group">
+      <label for="cakeDesc">Mô tả:</label>
+      <textarea id="cakeDesc" required placeholder="Mô tả ngắn gọn về bánh..."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="cakePrice">Giá (VNĐ):</label>
+      <input type="number" id="cakePrice" required placeholder="Nhập giá bánh..." />
+    </div>
+
+    <div class="form-group">
+      <label for="cakeCategory">Loại bánh:</label>
+      <input type="text" id="cakeCategory" placeholder="Nhập loại bánh (tùy chọn)..." />
+    </div>
+
+    <div class="form-group">
+      <label for="cakeImage">Ảnh bánh (URL):</label>
+      <input type="url" id="cakeImage" placeholder="Dán link ảnh bánh, ví dụ: https://example.com/cake.jpg" />
+      <div class="image-preview" id="imagePreview">
+        <span>🖼️ Xem trước ảnh tại đây</span>
+      </div>
+    </div>
+
+    <button type="submit">Tạo bánh</button>
+    <p id="createMessage"></p>
+  </form>
+</div>
+
 </body>
 </html>

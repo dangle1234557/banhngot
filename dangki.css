@@ -1,0 +1,78 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffe0e0, #fff7f7);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .register-container {
+    width: 360px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
+  
+  .register-container h2 {
+    margin-bottom: 20px;
+    color: #e67e22;
+  }
+  
+  .register-container label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #555;
+  }
+  
+  .register-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+  
+  .register-container button {
+    width: 100%;
+    background-color: #e67e22;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .register-container button:hover {
+    background-color: #d35400;
+  }
+  
+  #message {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .switch {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  
+  .switch a {
+    color: #e67e22;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  
+  .switch a:hover {
+    text-decoration: underline;
+  }
+  
